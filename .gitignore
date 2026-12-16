@@ -1,0 +1,25 @@
+# Hosting tools (local login/link state — never commit)
+.netlify/
+.wrangler/
+.vercel/
+
+# AI agent / editor settings
+.claude/
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+
+# Dependencies and logs
+node_modules/
+npm-debug.log*
+
+# Review screenshots (local only, large)
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,14 @@
+# Response headers (same syntax on Cloudflare Pages and Netlify)
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+# Make "Download CV" download the file on every browser, including iPhone Safari
+/assets/CV-Kop-Tichi-Marcel-Rodrigue.pdf
+  Content-Disposition: attachment; filename="CV-Kop-Tichi-Marcel-Rodrigue.pdf"
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*.webp
+  Cache-Control: public, max-age=604800
